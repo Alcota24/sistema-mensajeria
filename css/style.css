@@ -1,0 +1,121 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: system-ui, -apple-system, Segoe UI, roboto, Arial, sans-serif;
+    color: #111827;
+    background: #fff;
+}
+
+.pagina {
+    display: flex;
+    min-height: 100vh;
+}
+
+.chats {
+    flex: 0 0 320px;
+    border-right: 1px solid #e5e7eb;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 16px;
+    background: #fff;
+}
+
+.chat-principal {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.avatar-principal {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.info-chat {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    flex: 1;
+}
+.nombre-principal { font-size: 16px; font-weight: 600; }
+.estado {color: #6b7280; }
+
+.iconos {
+    display: flex;
+    gap: 8px;
+}
+.icono-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: #6b7280;
+    font-size: 22px;
+    padding: 4px;
+}
+.icono-btn:hover{
+    color: aqua;
+}
+
+.chat-nuevo {
+    background: #765bc6d6;
+    color: #fff;
+    border: none;
+    margin: 15px;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 300;
+}
+
+.lista-contactos {
+    list-style: none;
+    overflow: auto;
+    border-top: 1px solid #e5e7eb;
+}
+
+.contacto {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 14px;
+    border-bottom: 1px solid #e5e7eb;
+}
+.contacto:last-child{ border-bottom: 0;}
+.nombre-contacto { font-size: 14px; font-weight: 600; }
+.mensaje-info {color: #6b7280; font-size: 13px; }
+
+.bandeja {
+    flex: 1 1 auto;
+    background: #f3f4f6;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+.networking {
+    max-width: 560px;
+    text-align: center;
+}
+.logo-bandeja {
+    width: 180px;
+    height: 180px;
+    border-radius: 15px;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 10px;
+}
+.titulo {font-size: 40px; font-weight: 600; margin-bottom: 5px; }
+.subtitulo { line-height: 1.4;}
